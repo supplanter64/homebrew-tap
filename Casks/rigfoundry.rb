@@ -1,6 +1,6 @@
 cask "rigfoundry" do
   version "0.2.0-beta.11"
-  sha256 "54c5f22badb045c3b98703ff14fa93d83bf2d8ff7b39e9e69bfd3ee0cceb9212"
+  sha256 "cc2b2c1ef41638b10d8b9e082b2d8e4e8961a6dee63ede278fe77ab5038b97ea"
 
   url "https://github.com/supplanter64/RigFoundry/releases/download/v#{version}/RigFoundry_#{version}_universal.dmg"
   name "RigFoundry"
