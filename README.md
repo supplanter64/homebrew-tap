@@ -18,18 +18,18 @@ Upgrade:
 brew upgrade --cask supplanter64/tap/headrush-control
 ```
 
-### RigFoundry
+### RigBuilder
 
-Standalone guitar multi-effects rig host ([RigFoundry](https://github.com/supplanter64/RigFoundry), Universal macOS `arm64` + `x86_64`).
+Standalone guitar multi-effects rig host ([RigBuilder](https://github.com/supplanter64/RigBuilder), Universal macOS `arm64` + `x86_64`).
 
 ```sh
-brew install --cask supplanter64/tap/rigfoundry
+brew install --cask supplanter64/tap/rigbuilder
 ```
 
 Upgrade:
 
 ```sh
-brew upgrade --cask supplanter64/tap/rigfoundry
+brew upgrade --cask supplanter64/tap/rigbuilder
 ```
 
 > **macOS Gatekeeper Note**: Both casks are unsigned community builds (built without an Apple Developer Program subscription). Each cask clears the macOS Gatekeeper quarantine attribute (`xattr -cr`) automatically during installation.
