@@ -1,6 +1,6 @@
 cask "rigbuilder" do
-  version "0.2.0-beta.12"
-  sha256 "dc2d6a74e7a582d10e4a0c2fe4f80178e9cb13f74f6095ac2a1bbf060a95d8e8"
+  version "0.2.0-beta.13"
+  sha256 "12d50aa3cb14bc17bbd855240f00b8df08d9b3568452c87882e9ed1468e769b7"
 
   url "https://github.com/supplanter64/RigBuilder/releases/download/v#{version}/RigBuilder_#{version}_universal.dmg"
   name "RigBuilder"
