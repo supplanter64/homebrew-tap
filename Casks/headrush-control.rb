@@ -1,9 +1,9 @@
 cask "headrush-control" do
   arch arm: "-arm64", intel: ""
 
-  version "1.4.1"
-  sha256 arm:   "49ef30f23fd070e26dcb8b95069c5438f4b393d54338c50a865bd41a47c0cec9",
-         intel: "f052d700393f48af4888805277fe469b5c47cbcccfe01a9141126aca600c55d3"
+  version "1.4.2"
+  sha256 arm:   "6665b1ff2f2fa389f4f19d55964c12bec19b70ce8d86b63dd926080f638d8975",
+         intel: "2122099c74d8ade7c0f2f86affbf1a37f97ee9f2c48a26cfa60d079e8a00f714"
 
   url "https://github.com/supplanter64/headrush-control/releases/download/v#{version}/HeadRush.Control-#{version}#{arch}.dmg"
   name "HeadRush Control"
